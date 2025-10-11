@@ -1,0 +1,6 @@
+---
+icon: square-minus
+---
+
+# Uninstalling
+
