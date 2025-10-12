@@ -88,7 +88,7 @@ User: <mark style="color:green;">admin@example.com</mark> / passsword: <mark sty
 * GitHub Repository: ⭐ [CheckCle](https://github.com/operacle/checkcle.git)
 * Community Channels: Engage via discussions and issues!
 * Discord: Join our community [@discord](https://discord.gg/xs9gbubGwX)
-* X: [@tlengoss](https://x.com/tlengoss)
+* X: [@](https://x.com/tlengoss)[checkcle\_oss](https://x.com/checkcle_oss)
 
 ### Jump right in
 
