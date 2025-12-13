@@ -2,6 +2,7 @@
 
 * [Welcome to CheckCle](README.md)
 * [💡 System Usage Notice](system-usage-notice.md)
+* [Version Support](version-support.md)
 
 ## Getting Started
 
